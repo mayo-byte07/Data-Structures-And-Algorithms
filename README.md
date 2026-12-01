@@ -164,6 +164,7 @@
 | [1015-smallest-integer-divisible-by-k](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -321,6 +322,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0875-koko-eating-bananas](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1268-search-suggestions-system](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1268-search-suggestions-system) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -445,6 +447,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
@@ -452,6 +455,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/mayo-byte07/DSA-Python/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sorting
@@ -837,10 +841,12 @@
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 ## Graph Theory
 |  |
 | ------- |
@@ -899,4 +905,12 @@
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1015-smallest-integer-divisible-by-k) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/mayo-byte07/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
